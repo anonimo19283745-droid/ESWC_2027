@@ -41,7 +41,7 @@ Code, per-entity results and summaries behind the measures, figures and tables o
 | `rq2/stable_core.py` | band size on one run, stable core, margin and top-m retention, for three values of delta |
 | `rq2/analysis.py` | regressions, classes, agreement between models, AUROC |
 
-Datasets, trained models and embeddings are not included. Section 4 tells where to obtain the datasets and Section 6 how the models were trained.
+Datasets, trained models and embeddings are not included. Section 3 tells where to obtain the datasets.
 
 ## 2. From the paper to the repository
 
