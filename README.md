@@ -62,7 +62,7 @@ Datasets, trained models and embeddings are not included. Section 3 tells where 
 | Section 3.2: sensitivity of the pooled Rescue to tau | `results/summaries/rq1_summary.csv` | `scripts/fig2_rq1_main.py` |
 | Section 3.4: delta of 0.25 and 1, unstable entities | `results/sensitivity/delta_auroc.csv` | `src/rq2/analysis.py` |
 | Section 3.4: delta of 0.25 and 1, stable neighbors | `results/sensitivity/delta_stable_core.csv` | `src/rq2/stable_core.py` |
-| Section 4: test MRR of the link prediction models | `results/summaries/mrr.csv` | see Section 6, step 1 |
+| Section 4: test MRR of the link prediction models | `results/summaries/mrr.csv` | trained with the code of https://github.com/Wimmics/LinkPerdition |
 | Section 5.1: MACD distributions and correlations with Drift | `results/per_entity/macd/`, `results/summaries/rq1_macd.csv`, `figures/extra_rq1_macd.pdf` | `scripts/extra_rq1_macd.py` |
 | Section 5.2: coefficients, confidence intervals and R² of the three RQ2 regressions | `results/summaries/rq2_coefficients.csv`, `results/summaries/rq2_r2.csv` | `src/rq2/analysis.py` |
 | Section 5.2: pooled Rescue per Twins class | `results/summaries/rq2_twins_classes.csv` | `src/rq2/analysis.py` |
